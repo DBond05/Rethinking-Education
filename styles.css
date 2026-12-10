@@ -1,0 +1,218 @@
+  :root {
+        --background-color: #ffffff;
+        --text-color: #000000;
+		--link-color: #0d6efd;
+		--brand-navy: rgb(20, 45, 80);
+    --brand-green: rgb(37, 131, 75);
+    --brand-gold: rgb(233, 165, 43);
+	--sun-yellow: rgb(253, 203,3);
+
+        /* Bootstrap primary */
+      }
+
+      /* Dark mode */
+      body.dark-mode {
+        --background-color: rgb(94, 99, 108);
+        --text-color: white;
+		--link-color: white;
+		--brand-green:#AFD403 ;
+
+      }
+
+      #navbar {
+        min-height: 600px;
+        background-color: var(--brand-navy);
+      }
+	  
+.btn{
+background: var(--brand-gold);
+border-radius:15px;
+  padding: 10px;
+  margin: 10px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  outline: none;
+  border: none;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19)
+	  }
+	  
+	
+.btn:hover{  
+   background: var(--sun-yellow);
+   color: #000;
+  }
+.btn:active{
+ background: var(--sun-yellow);
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 3px 10px 0 rgba(0,0,0,0.19);
+  transform: translateY(4px);
+}
+
+a{
+	color: var(--link-color);
+}
+      body {
+      
+        background-color: var(--background-color);
+        color: var(--text-color);
+		
+		
+      }
+
+
+.spinline{ 
+color: var(--brand-green);
+font-weight: 500;
+}
+	  
+	  
+
+      #logoImg {
+        background-color: var(--background-color);
+        max-height:305px ;
+        min-width:152px;
+        max-width:190px ;
+      }
+	  .label-text{
+	  color: var(--text-color);
+	  }
+
+      .btn-sm {
+        border: none;
+		text-align: left;
+      }
+
+      .no-li-icon {
+        list-style-type: none;
+		
+      }
+	  
+
+     
+	 
+	 
+	 
+
+      button img {
+        max-height: 50px;
+
+      }
+	  
+      #banner {
+    display: flex;
+    padding: 3rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+	box-shadow:1px 0 5px 1px;
+	border-radius:15px;
+	border-left: 10px solid var(--brand-gold);
+   background-image: linear-gradient(
+        135deg,
+        rgb(39, 65, 99),
+        rgb(20, 45, 80) 60%,
+        rgb(15, 35, 63)
+    );
+}
+    
+
+   
+
+#banner h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.25);
+
+}
+
+#banner h4{
+	color: var(--brand-gold);
+	font-size: 1.5rem;
+	font-weight: 700;
+	text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.25);
+}
+h6{
+	color: var(--brand-gold);
+	font-weight: 500;
+	text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.25);
+}
+
+h5{
+	color: var(--brand-green);
+	font-weight: 700;
+	text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.25);
+}
+h4{
+	color: var(--brand-navy);
+	font-weight: 700;
+	text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.25);
+}
+#insp{
+	float:right;
+	max-width: 70%;
+}
+
+	  /* mobile screen adjustments */
+    
+	
+		/* min-width is for desktop */
+      @media(min-width:767.98px){
+	  
+	  /* custom width and center 
+	  applied to carousel cards */
+		.cw-90{
+		width: 90% !important;
+		margin-left: auto;
+		margin-right: auto;
+		}
+		
+	    #navbuttontoggler {
+			display: none;
+		}
+		#navbarButtons {
+			display: flex !important;
+		}
+        #banner{
+          display:block;
+        }
+       
+      }
+	  
+	  /* max-width is mobile view */
+     @media (max-width: 767.98px) {
+ 
+		.btn.d-flex {
+			display: flex !important;
+			align-items: center;
+			justify-content: flex-start;
+			gap: 0.5rem;
+			width: 100%;
+			margin-bottom: 0.5rem;
+		}
+
+  
+		h1, h2 {
+			font-size: 1.25rem;
+			}
+			
+		#navbuttontoggler {
+			display: block;
+			margin-bottom: 1rem;
+		  }
+
+		#navbar {
+			padding: 1rem;
+			}
+			
+	.label-text {
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+		display: inline-block;
+		max-width: 95%; 
+}
+
+	}
+      
+}
