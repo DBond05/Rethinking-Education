@@ -18,6 +18,9 @@
 		--brand-green:#AFD403 ;
 
       }
+	  body.dark-mode h1 {
+    text-shadow: 0 0 3px rgba(255, 255, 255, 0.8);
+}
 
       #navbar {
         min-height: 600px;
@@ -170,6 +173,7 @@ h4{
         display: block;
     }
 }
+
 	  
 	  /* max-width is mobile view */
      @media (max-width: 767.98px) {
@@ -198,6 +202,7 @@ h4{
 
 		#navbar {
 			padding: 1rem;
+			min-height: 0;
 			}
 			
 	.label-text {
