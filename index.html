@@ -1,280 +1,566 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Rethinking Education</title>
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
- <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  
-   <div class="container-fluid" id ="top">
-  <div class="row">
-    <nav class="col-12 col-md-3 border p-3" id="navbar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rethinking Education</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
 
-      <button id="navbuttontoggler" class="navbar-toggler align-self-start" type="button" data-bs-toggle="collapse" data-bs-target="#navbarButtons"  aria-controls="navbarButtons" aria-expanded="false" aria-label="Toggle navigation">
-      <i class="fa-solid fa-bars"></i>
-    </button>
-		
-      <div class="row justify-content-center">
-       <div class="d-flex flex-column align-items-center">
-        <a class="navbar-brand align-self-center" href="#">
-			<img src="images/logo.png" class="border border-warning rounded-circle img-fluid ratio ratio-1x1"
-            id="logoImg" alt="Logo">
-		</a>
-		</div>
-    <div class="collapse navbar-collapse flex-column row" id="navbarButtons">
-	   
-          <button class="btn" onClick="window.location.href='#vision'">Our Vision</button>
-          <button class="btn" onClick="window.location.href='#approach'">Different Approach</button>
-          <button class="btn" onClick="window.location.href='#family'">
-           Family Centric </button>
-		   <button class="btn"
-            onClick="window.location.href='#tech'">Technology</button>
-          <button class="btn"
-            onClick="window.location.href='#pilot'">Getting Started</button>
-          <button class="btn" onClick="window.location.href='#conclusion'">
-            Conclusion</button>
-			</div>
-			
-			 
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container-fluid" id="top">
+      <div class="row">
+        <nav class="col-12 col-md-3 border p-3" id="navbar">
+          <button
+            id="navbuttontoggler"
+            class="navbar-toggler align-self-start"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarButtons"
+            aria-controls="navbarButtons"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="row justify-content-center">
+            <div class="d-flex flex-column align-items-center">
+              <a class="navbar-brand align-self-center" href="#">
+                <img
+                  src="images/logo.png"
+                  class="border border-warning rounded-circle img-fluid ratio ratio-1x1"
+                  id="logoImg"
+                  alt="Logo"
+                />
+              </a>
+            </div>
+            <div
+              class="collapse navbar-collapse flex-column row"
+              id="navbarButtons"
+            >
+              <button class="btn" onClick="window.location.href='#vision'">
+                Our Vision
+              </button>
+              <button class="btn" onClick="window.location.href='#approach'">
+                Different Approach
+              </button>
+              <button class="btn" onClick="window.location.href='#family'">
+                Family Centric
+              </button>
+              <button class="btn" onClick="window.location.href='#tech'">
+                Technology
+              </button>
+              <button class="btn" onClick="window.location.href='#pilot'">
+                Getting Started
+              </button>
+              <button class="btn" onClick="window.location.href='#conclusion'">
+                Conclusion
+              </button>
+              <button class="btn" id="contactButton" type="button">
+                Contact
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <div class="col-md-9" id="page">
+          <div class="form-check form-switch">
+            <input
+              class="form-check-input"
+              type="checkbox"
+              role="switch"
+              id="flexSwitchCheckDefault"
+            />
+            <label class="form-check-label" for="flexSwitchCheckDefault"
+              >Mode</label
+            >
+          </div>
+          <div id="banner" class="m-5 p-3">
+            <h1 class="text-light">Rethinking Education:</h1>
+            <h4>A New Model for Learning</h4>
+          </div>
+          <h4>Our Mission</h4>
+          <p>
+            Our mission is to improve our society by preparing children to
+            become better citizens. We don't just want to prepare our children
+            to live in the world as it is today but to prepare them to bring
+            about the future promise of our society. We want to prepare them for
+            work but also to fullfill their potential to become successful
+            leaders and parents of the next generation.
+          </p>
+          <p>
+            Our mission is to teach children<span class="spinline">
+              **how to learn, rather than what to think**</span
+            >. We want students to develop the ability to ask questions, conduct
+            research, evaluate sources, recognize bias, examine evidence, form
+            their own conclusions, and communicate their reasoning effectively.
+            They should feel comfortable questioning information presented to
+            them, including information provided by teachers, parents,
+            institutions, and even our own organization.
+          </p>
+          <br />
+          <br />
+          <p><a href="#top"> Back to top.</a></p>
+          <br />
+          <br />
+          <h4 id="vision">Our Vision</h4>
+          <p>
+            The purpose of education should be to prepare children to become
+            independent, capable, curious individuals who know how to learn,
+            think critically, solve problems, and make informed decisions. Yet
+            much of modern education remains centered on institutional
+            structures, standardized expectations, grade levels, and the
+            delivery of information. Students are often evaluated on their
+            ability to reproduce what they have been taught rather than their
+            ability to independently acquire, evaluate, understand, and apply
+            knowledge.
+          </p>
+          <p>
+            We envision a different approach. We do not intend to replace one
+            prescribed way of thinking with another. Instead, we want to create
+            an environment where intellectual independence is encouraged,
+            curiosity is protected, and conclusions are reached through
+            exploration and evidence rather than instruction alone.
+          </p>
+          <br />
+          <br />
+          <p><a href="#top"> Back to top.</a></p>
+          <br />
+          <br />
+          <h4 id="approach">A Different Approach to Education</h4>
+          <p>
+            Our educational model moves away from traditional age-based grade
+            levels and standardized pacing. Students progress according to
+            demonstrated understanding and mastery of individual competencies. A
+            child's academic development should not be restricted by the
+            expectations associated with a particular age or grade.
+          </p>
+
+          <p>
+            One student may be studying advanced mathematics while continuing to
+            develop reading skills. Another may have already mastered several
+            subjects traditionally taught at higher grade levels. Both should be
+            able to progress according to their individual abilities and needs.
+          </p>
+          <p>
+            Progress will be documented through competency-based learning
+            records that identify what students understand, what they are
+            currently learning, and where additional instruction or practice is
+            needed. Assessment will focus on demonstrated knowledge, independent
+            application, retention, and the ability to explain and communicate
+            understanding.
+          </p>
+          <p>
+            Teachers will serve primarily as guides and facilitators of
+            learning. Their responsibility will not simply be to deliver
+            information, but to help students discover how to find, evaluate,
+            organize, understand, and apply it. Teachers should be comfortable
+            acknowledging when they do not know an answer and demonstrating how
+            to find one. Students should learn that being wrong is not a
+            failure, but an opportunity to investigate, reconsider, and improve
+            their understanding.
+          </p>
+          <h6>Learning Beyond the Classroom</h6>
+          <p>
+            Formal instruction will initially occupy approximately two hours of
+            the daily schedule, but education will not be confined to those
+            instructional periods. The remainder of the day will provide
+            opportunities for independent study, projects, practical activities,
+            collaboration, research, creative exploration, and the development
+            of interpersonal skills.
+          </p>
+          <p>
+            A child's interest in one subject may become the starting point for
+            learning across many disciplines. An interest in marine biology, for
+            example, can lead to the study of biology, chemistry, mathematics,
+            weather, geography, environmental science, and technology. Rather
+            than limiting children to predetermined subject boundaries, we want
+            to encourage them to follow questions and discover the connections
+            between different areas of knowledge.
+          </p>
+          <p>
+            Students will also have opportunities to teach one another.
+            Explaining a concept to someone else requires a level of
+            understanding that goes beyond memorizing an answer. Peer
+            instruction, collaborative projects, and shared responsibilities
+            will help develop communication, cooperation, and problem-solving
+            skills.
+          </p>
+          <p>
+            Our objective is to create an environment where learning becomes a
+            natural part of everyday life rather than an activity children
+            associate exclusively with school.
+          </p>
+          <br />
+          <div id="insp">
+            <h5>**life is learning. There are no breaks from life.**</h5>
+          </div>
+          <br />
+          <br />
+          <p><a href="#top"> Back to top.</a></p>
+          <br />
+          <br />
+          <h4 id="family">Education Built Around the Family</h4>
+          <p>
+            We envision an educational service that adapts to the needs of
+            families rather than requiring families to organize their lives
+            around institutional schedules.
+          </p>
+          <p>
+            Parents will remain actively involved in directing their children's
+            educational priorities. Through the organization's software
+            platform, parents will be able to select subjects and learning
+            objectives, review progress, communicate with educators, and
+            participate in educational planning. The parent will be allowed to
+            monitor their child while at the learning center. We will facilitate
+            private communications between child and parent. We will install
+            encrypted visual monitoring devices in common areas so that parent
+            can log in and visually assess their child at anytime that they are
+            at the learning center.
+          </p>
+
+          <p>
+            The organization will operate similarly to a subscription-based
+            educational platform, providing families with access to educational
+            infrastructure, instructional support, learning resources,
+            technology, and physical learning environments.
+          </p>
+          <p>
+            The service will provide flexible scheduling and year-round
+            availability, recognizing that families have different employment
+            schedules, responsibilities, and circumstances. Extended operating
+            hours and flexible participation options will help accommodate
+            families who work nontraditional schedules, including healthcare
+            professionals and other shift workers.
+          </p>
+          <p>
+            The child and their family will not be held responsible for the
+            child's attendence. If a child is resistant to coming to school or
+            participation in the educational program, our first assumption will
+            be that the program needs to be adjusted, not the child. Engaging
+            the child will be our responsiblity. If the child is ill there will
+            be online access to their studies simular to when an adult is ill
+            and works remotely. We expect that because of the extended hours,
+            online access and year round daily access to the facilities the
+            child will more than meet the required attendence laws for the
+            state.
+          </p>
+
+          <br />
+          <br />
+          <p><a href="#top"> Back to top.</a></p>
+          <br />
+          <br />
+          <h4 id="tech">Technology and Individualized Learning</h4>
+          <p>
+            Technology will provide the infrastructure necessary to support
+            individualized education and eventually expand the service beyond
+            physical campuses.
+          </p>
+          <p>
+            We intend to develop an educational software platform that maintains
+            student learning profiles, tracks competency development, supports
+            individualized learning plans, provides progress reports, and
+            facilitates communication between parents and educators.
+          </p>
+          <p>
+            Artificial intelligence may assist with generating educational
+            materials, adapting lessons to individual reading levels and
+            interests, providing additional practice, and identifying areas
+            where students may need support. These tools will supplement the
+            work of educators rather than replace human instruction,
+            supervision, and judgment.
+          </p>
+          <p>
+            The platform will also allow the organization to maintain consistent
+            educational records across campuses and provide continuity when
+            students move between locations or instructional environments.
+          </p>
+          <p>
+            Ultimately, the technology will make it possible to provide
+            educational services to families who may not have access to a
+            physical campus, creating opportunities for the organization to grow
+            beyond its initial locations.
+          </p>
+          <h6>Small Learning Communities</h6>
+          <p>
+            Rather than beginning with large institutional campuses, we envision
+            a network of small, home-like learning centers.
+          </p>
+          <p>
+            These environments will bring together children of different ages
+            and abilities, allowing them to learn collaboratively while
+            progressing individually. Each campus will provide spaces for formal
+            instruction, independent study, creative activities, practical
+            projects, and community interaction.
+          </p>
+          <p>
+            The organization will use a shared leadership model in which
+            educational and administrative responsibilities are distinct but
+            equally important. Educational leadership will oversee instruction,
+            student development, and mastery assessment. Administrative
+            leadership will manage operations, scheduling, records, facilities,
+            and financial administration.
+          </p>
+          <p>
+            Both roles will work collaboratively, demonstrating the mutual
+            respect, shared responsibility, and constructive problem-solving we
+            expect students to develop.
+          </p>
+          <p>
+            A central organizational authority will maintain standards, oversee
+            accountability, resolve serious disputes, and ensure that individual
+            campuses remain consistent with the organization's mission while
+            retaining reasonable operational autonomy.
+          </p>
+          <p>
+            We believe children learn as much from observing the behavior of the
+            adults around them as they do from formal instruction. Our campuses
+            should therefore model the principles we teach: fairness,
+            responsibility, transparency, respect, and cooperation.
+          </p>
+          <br />
+          <div id="insp">
+            <h5>
+              **Justice without cruelty. Accountability without humiliation.
+              Mercy without favoritism.**
+            </h5>
+          </div>
+          <br />
+          <br />
+          <h6>A Network of Learning Opportunities</h6>
+          <p>
+            As the organization develops, we envision establishing additional
+            campuses with different educational emphases and specialized
+            resources.
+          </p>
+          <p>
+            Some locations may emphasize science and technology, music and the
+            arts, business and entrepreneurship, or practical trades and skills.
+            Other locations may be designed around the scheduling needs of
+            particular working communities.
+          </p>
+          <p>
+            Students will still receive a broad educational foundation
+            regardless of their campus. Specialized instructors and
+            subject-matter experts may travel between locations, allowing
+            students to benefit from resources that would be difficult or
+            unnecessarily expensive for every individual campus to maintain.
+          </p>
+          <p>
+            Campuses may also collaborate on projects, combining their different
+            areas of expertise to create opportunities that would not be
+            available within a single small learning community.
+          </p>
+
+          <br />
+          <br />
+          <p><a href="#top"> Back to top.</a></p>
+          <br />
+          <br />
+
+          <h4 id="pilot">Establishing the First Campus</h4>
+          <p>
+            The organization will begin with a small pilot program serving
+            children ages 6 through 12. This defined age range is intended to
+            establish a manageable starting point while allowing the
+            organization to demonstrate the educational model, evaluate its
+            effectiveness, and develop sustainable operating practices.
+          </p>
+          <p>
+            Younger children are an important part of our long-term vision.
+            However, early-childhood programs require additional staffing,
+            supervision, facilities, and specialized resources. We intend to
+            introduce younger age groups as the organization develops the
+            financial and operational capacity to serve them appropriately.
+          </p>
+          <p>
+            The initial pilot will focus on demonstrating measurable educational
+            progress, refining instructional methods, testing the technology
+            platform, establishing realistic operating costs, and developing the
+            organizational structure necessary for future expansion.
+          </p>
+          <p>
+            We are considering a nonprofit organizational structure supported
+            through family tuition, charitable contributions, grants, employer
+            partnerships, and scholarship funding. Our intention is to create an
+            educational opportunity that is accessible to families across
+            different economic circumstances, rather than limiting participation
+            exclusively to those who can afford the full cost of tuition.
+          </p>
+          <p>
+            The first campus will serve as the foundation for evaluating the
+            model and establishing the evidence necessary to support additional
+            locations.
+          </p>
+          <br />
+          <br />
+          <p><a href="#top"> Back to top.</a></p>
+          <br />
+          <br />
+          <h4 id="conclusion">Conclusion</h4>
+
+          <p>
+            Our objective is not simply to prepare students to graduate from a
+            school. We want to prepare them to participate meaningfully in the
+            world around them.
+          </p>
+          <p>
+            Students will develop academic competencies alongside practical
+            knowledge, communication skills, research abilities, financial
+            literacy, problem-solving, and the capacity to work collaboratively
+            with others.
+          </p>
+          <p>
+            Our model establishes age 16 as the earliest graduation point,
+            regardless of how advanced a student's academic progress may be.
+            Students will have time to develop beyond academic achievement,
+            explore interests, gain practical experience, and consider future
+            educational and career opportunities.
+          </p>
+          <p>
+            Upon completion of the program, each student will have an
+            educational portfolio documenting academic competencies, projects,
+            research, demonstrated skills, and personal areas of development.
+            This record will help students pursue higher education, technical
+            training, apprenticeships, employment, or other opportunities
+            appropriate to their individual circumstances.
+          </p>
+          <p>
+            We are not educating children merely to succeed in the world as it
+            exists. We are preparing them to understand it, contribute to it,
+            and participate in creating the world that comes next.
+          </p>
+
+          <p>
+            We believe education should do more than transfer information from
+            one generation to the next. It should develop the ability to acquire
+            knowledge, question assumptions, recognize problems, evaluate
+            possibilities, and create solutions.
+          </p>
+          <p>
+            Children should not leave an educational environment believing that
+            learning ends when school ends, that knowledge belongs exclusively
+            to authorities, or that their responsibility is simply to remember
+            what someone else has told them.
+          </p>
+          <p>
+            They should leave knowing how to find answers, how to recognize when
+            an answer is unreliable, how to change their minds when presented
+            with better evidence, and how to continue learning long after formal
+            education is complete.
+          </p>
+          <p>
+            Our vision is to create an educational community that places
+            curiosity, intellectual independence, individual development, and
+            lifelong learning at the center of everything it does. We are not
+            simply proposing another school or another homeschooling option. We
+            are proposing a different way to organize educational services
+            around children and families, supported by technology, professional
+            instruction, and a community that recognizes learning as a lifelong
+            process.
+          </p>
+          <br />
+          <div id="insp">
+            <h5>
+              **The ultimate measure of our success will not be how well
+              children learn to follow instructions, but how well they learn to
+              think, discover, question, create, and direct their own
+              learning.**
+            </h5>
+          </div>
+
+          <br />
+          <br />
+          <p><a href="#top"> Back to top.</a></p>
+          <br />
+          <br />
+        </div>
       </div>
-    </nav>
- 
+    </div>
+    <!-- Contact overlay -->
+    <div id="contactOverlay" class="contact-overlay">
+      <div id="contactPopover" class="contact-popover">
+        <button
+          id="closeContact"
+          class="contact-close"
+          type="button"
+          aria-label="Close contact panel"
+        >
+          &times;
+        </button>
+        <div class="contactpage">
+          <h4>Get in Touch</h4>
 
- 
-   <div class=" col-md-9" id="page">
-      <div class="form-check form-switch">
-        <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault" />
-        <label class="form-check-label" for="flexSwitchCheckDefault">Mode</label>
-      </div>
-      <div id="banner" class="m-5  p-3 ">
-        <h1 class="text-light"> Rethinking Education: </h1>
-		<h4> A New Model for Learning</h4>
-      </div>
-      <h4>Our Mission </h4>
-      <p> Our mission is to improve our society by preparing children to become better citizens. We don't just want to prepare our children to live in the world as it is today but to prepare them to bring about the future promise of our society. We want to prepare them for work but also to fullfill their potential to become successful leaders and parents of the next generation.
-      </p>
-	  <p>
-	  Our mission is to teach children<span class="spinline"> **how to learn, rather than what to think**</span>. We want students to develop the ability to ask questions, conduct research, evaluate sources, recognize bias, examine evidence, form their own conclusions, and communicate their reasoning effectively. They should feel comfortable questioning information presented to them, including information provided by teachers, parents, institutions, and even our own organization.
-	  </p>
-	  <br> 
-	<br>
-	<p><a href="#top"> Back to top.</a></p>
-	<br>
-	<br>
-	  <h4 id="vision">Our Vision</h4>
-	  <p>The purpose of education should be to prepare children to become independent, capable, curious individuals who know how to learn, think critically, solve problems, and make informed decisions. Yet much of modern education remains centered on institutional structures, standardized expectations, grade levels, and the delivery of information. Students are often evaluated on their ability to reproduce what they have been taught rather than their ability to independently acquire, evaluate, understand, and apply knowledge.
-		</p>
-		<p>We envision a different approach. We do not intend to replace one prescribed way of thinking with another. Instead, we want to create an environment where intellectual independence is encouraged, curiosity is protected, and conclusions are reached through exploration and evidence rather than instruction alone.
-		</p>
-		<br> 
-	<br>
-	<p><a href="#top"> Back to top.</a></p>
-	<br>
-	<br>
-	<h4 id="approach"> A Different Approach to Education</h4>
-	<p>
-	Our educational model moves away from traditional age-based grade levels and standardized pacing. Students progress according to demonstrated understanding and mastery of individual competencies. A child's academic development should not be restricted by the expectations associated with a particular age or grade.
+          <p>
+            Have questions? or want to learn more? We'd love to hear from you.
+          </p>
+          
+          <form id="contactForm">
+            <input
+              type="hidden"
+              name="access_key"
+              value="bd72a680-f62c-4ed5-b8b4-1c056d772b62"
+            />
+            <label class="form-label" for="contactName">Name:</label>
+            <input
+              class="form-control"
+              type="text"
+              id="contactName"
+              name="contactName"
+              required
+            />
+            <label class="form-label" for="contactEmail">Email:</label>
+            <input
+              class="form-control"
+              type="email"
+              id="contactEmail"
+              name="contactEmail"
+              required
+            />
+            <textarea
+              class="form-control"
+              id="contactMessage"
+              name="contactMessage"
+              placeholder="Write your message here..."
+              rows="3"
+              required
+            ></textarea>
 
-	</p>
-	
-	<P>
-	One student may be studying advanced mathematics while continuing to develop reading skills. Another may have already mastered several subjects traditionally taught at higher grade levels. Both should be able to progress according to their individual abilities and needs.
-	</p>
-	<P>
-	Progress will be documented through competency-based learning records that identify what students understand, what they are currently learning, and where additional instruction or practice is needed. Assessment will focus on demonstrated knowledge, independent application, retention, and the ability to explain and communicate understanding.
-	</p>
-	<P>
-	Teachers will serve primarily as guides and facilitators of learning. Their responsibility will not simply be to deliver information, but to help students discover how to find, evaluate, organize, understand, and apply it. Teachers should be comfortable acknowledging when they do not know an answer and demonstrating how to find one. Students should learn that being wrong is not a failure, but an opportunity to investigate, reconsider, and improve their understanding.
-	</p>
-	<h6> Learning Beyond the Classroom</h6>
-	<P>
-	Formal instruction will initially occupy approximately two hours of the daily schedule, but education will not be confined to those instructional periods. The remainder of the day will provide opportunities for independent study, projects, practical activities, collaboration, research, creative exploration, and the development of interpersonal skills.
-	</p>
-	<p>
-
-A child's interest in one subject may become the starting point for learning across many disciplines. An interest in marine biology, for example, can lead to the study of biology, chemistry, mathematics, weather, geography, environmental science, and technology. Rather than limiting children to predetermined subject boundaries, we want to encourage them to follow questions and discover the connections between different areas of knowledge.
-</p>
-	<p>
-Students will also have opportunities to teach one another. Explaining a concept to someone else requires a level of understanding that goes beyond memorizing an answer. Peer instruction, collaborative projects, and shared responsibilities will help develop communication, cooperation, and problem-solving skills.
-</p>
-	<p>
-Our objective is to create an environment where learning becomes a natural part of everyday life rather than an activity children associate exclusively with school.
-	</p>
-	<br>
-	<div id="insp">
-	<h5>
-	**life is learning. There are no breaks from life.**
-	</h5>
-	</div>
-	<br> 
-	<br>
-	<p><a href="#top"> Back to top.</a></p>
-	<br>
-	<br>
-	<h4 id="family">Education Built Around the Family </h4>
-	<P>
-	We envision an educational service that adapts to the needs of families rather than requiring families to organize their lives around institutional schedules.
-	</p>
-	<p>
-	Parents will remain actively involved in directing their children's educational priorities. Through the organization's software platform, parents will be able to select subjects and learning objectives, review progress, communicate with educators, and participate in educational planning. The parent will be allowed to monitor their child while at the learning center. We will facilitate private communications between child and parent. We will install encrypted visual monitoring devices in common areas so that parent can log in and visually assess their child at anytime that they are at the learning center. 
-	</p>
-	
-	<p>
-The organization will operate similarly to a subscription-based educational platform, providing families with access to educational infrastructure, instructional support, learning resources, technology, and physical learning environments.
-</p>
-	<p>
-The service will provide flexible scheduling and year-round availability, recognizing that families have different employment schedules, responsibilities, and circumstances. Extended operating hours and flexible participation options will help accommodate families who work nontraditional schedules, including healthcare professionals and other shift workers.
-</p>
-<p>
-	The child and their family will not be held responsible for the child's attendence. If a child is resistant to coming to school or participation in the educational program, our first assumption will be that the program needs to be adjusted, not the child. Engaging the child will be our responsiblity. If the child is ill there will be online access to their studies simular to when an adult is ill and works remotely. We expect that because of the extended hours, online access and year round daily access to the facilities the child will more than meet the required attendence laws for the state. 
-	</p>
-	
-	<br> 
-	<br>
-	<p><a href="#top"> Back to top.</a></p>
-	<br>
-	<br>
-		<h4 id="tech">Technology and Individualized Learning</h4>
-	<p>
-	Technology will provide the infrastructure necessary to support individualized education and eventually expand the service beyond physical campuses.
-</p>
-<p>
-We intend to develop an educational software platform that maintains student learning profiles, tracks competency development, supports individualized learning plans, provides progress reports, and facilitates communication between parents and educators.
-</p>
-<p>
-Artificial intelligence may assist with generating educational materials, adapting lessons to individual reading levels and interests, providing additional practice, and identifying areas where students may need support. These tools will supplement the work of educators rather than replace human instruction, supervision, and judgment.
-</p>
-<p>
-The platform will also allow the organization to maintain consistent educational records across campuses and provide continuity when students move between locations or instructional environments.
-</p>
-<p>
-Ultimately, the technology will make it possible to provide educational services to families who may not have access to a physical campus, creating opportunities for the organization to grow beyond its initial locations.
-
-</p>
-	<h6>Small Learning Communities</h6>
-	<p>
-Rather than beginning with large institutional campuses, we envision a network of small, home-like learning centers.
-</p>
-<p>
-
-These environments will bring together children of different ages and abilities, allowing them to learn collaboratively while progressing individually. Each campus will provide spaces for formal instruction, independent study, creative activities, practical projects, and community interaction.
-</p>
-<p>
-The organization will use a shared leadership model in which educational and administrative responsibilities are distinct but equally important. Educational leadership will oversee instruction, student development, and mastery assessment. Administrative leadership will manage operations, scheduling, records, facilities, and financial administration.
-</p>
-<p>
-Both roles will work collaboratively, demonstrating the mutual respect, shared responsibility, and constructive problem-solving we expect students to develop.
-</p>
-<p>
-A central organizational authority will maintain standards, oversee accountability, resolve serious disputes, and ensure that individual campuses remain consistent with the organization's mission while retaining reasonable operational autonomy.
-</p>
-<p>
-We believe children learn as much from observing the behavior of the adults around them as they do from formal instruction. Our campuses should therefore model the principles we teach: fairness, responsibility, transparency, respect, and cooperation.
-
-	</p>
-	<br>
-	<div id="insp">
-	<h5> **Justice without cruelty. Accountability without humiliation. Mercy without favoritism.**</h5>
-	</div>
-	<br>
-	<br>
-	<h6>A Network of Learning Opportunities</h6>
-	<p>
-	As the organization develops, we envision establishing additional campuses with different educational emphases and specialized resources.
-</p>
-<p>
-Some locations may emphasize science and technology, music and the arts, business and entrepreneurship, or practical trades and skills. Other locations may be designed around the scheduling needs of particular working communities.
-</p>
-<p>
-Students will still receive a broad educational foundation regardless of their campus. Specialized instructors and subject-matter experts may travel between locations, allowing students to benefit from resources that would be difficult or unnecessarily expensive for every individual campus to maintain.
-</p>
-<p>
-Campuses may also collaborate on projects, combining their different areas of expertise to create opportunities that would not be available within a single small learning community.
-
-	</p>
-	
-	<br> 
-	<br>
-	<p><a href="#top"> Back to top.</a></p>
-	<br>
-	<br>
-
-
-<h4 id="pilot"> Establishing the First Campus</h4>	
-<p>
-The organization will begin with a small pilot program serving children ages 6 through 12. This defined age range is intended to establish a manageable starting point while allowing the organization to demonstrate the educational model, evaluate its effectiveness, and develop sustainable operating practices.
-</p>
-<p>
-Younger children are an important part of our long-term vision. However, early-childhood programs require additional staffing, supervision, facilities, and specialized resources. We intend to introduce younger age groups as the organization develops the financial and operational capacity to serve them appropriately.
-</p>
-<p>
-The initial pilot will focus on demonstrating measurable educational progress, refining instructional methods, testing the technology platform, establishing realistic operating costs, and developing the organizational structure necessary for future expansion.
-</p>
-<p>
-We are considering a nonprofit organizational structure supported through family tuition, charitable contributions, grants, employer partnerships, and scholarship funding. Our intention is to create an educational opportunity that is accessible to families across different economic circumstances, rather than limiting participation exclusively to those who can afford the full cost of tuition.
-</p>
-<p>
-The first campus will serve as the foundation for evaluating the model and establishing the evidence necessary to support additional locations.
-</p>
-<br>
-<br>
-<p><a href="#top"> Back to top.</a></p>
-<br>
-<br>
-<h4 id='conclusion'>Conclusion</h4>
-
-<p>
-Our objective is not simply to prepare students to graduate from a school. We want to prepare them to participate meaningfully in the world around them.
-</p>
-<p>
-Students will develop academic competencies alongside practical knowledge, communication skills, research abilities, financial literacy, problem-solving, and the capacity to work collaboratively with others.
-</p>
-<p>
-Our model establishes age 16 as the earliest graduation point, regardless of how advanced a student's academic progress may be. Students will have time to develop beyond academic achievement, explore interests, gain practical experience, and consider future educational and career opportunities.
-</p>
-<p>
-Upon completion of the program, each student will have an educational portfolio documenting academic competencies, projects, research, demonstrated skills, and personal areas of development. This record will help students pursue higher education, technical training, apprenticeships, employment, or other opportunities appropriate to their individual circumstances.
-</p>
-<p>
-We are not educating children merely to succeed in the world as it exists. We are preparing them to understand it, contribute to it, and participate in creating the world that comes next.
-</p>
-
-<p>
-We believe education should do more than transfer information from one generation to the next. It should develop the ability to acquire knowledge, question assumptions, recognize problems, evaluate possibilities, and create solutions.
-</p>
-<p>
-Children should not leave an educational environment believing that learning ends when school ends, that knowledge belongs exclusively to authorities, or that their responsibility is simply to remember what someone else has told them.
-</p>
-<p>
-They should leave knowing how to find answers, how to recognize when an answer is unreliable, how to change their minds when presented with better evidence, and how to continue learning long after formal education is complete.
-</p>
-<p>
-Our vision is to create an educational community that places curiosity, intellectual independence, individual development, and lifelong learning at the center of everything it does.
-
-We are not simply proposing another school or another homeschooling option. We are proposing a different way to organize educational services around children and families, supported by technology, professional instruction, and a community that recognizes learning as a lifelong process.
-</p>
-<br>
-<div id="insp">
-<h5>
-**The ultimate measure of our success will not be how well children learn to follow instructions, but how well they learn to think, discover, question, create, and direct their own learning.**
-</h5>
-</div>
-
-<br>
-<br>
-<p><a href="#top"> Back to top.</a></p>
-<br>
-<br>
-</div>
-</div>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="script.js"></script>
-</body>
+            <button id="submitContact" class="btn" type="submit">Send Message</button>
+            <button  class="btn"  id="cancelContact" type="button" > Cancel </button>
+          </form>
+		  <div
+            id="errorMessage"
+            class="alert alert-danger"
+            role="alert"
+          >
+            <p>Something went wrong. Please try again.</p>
+          </div>
+        </div>
+        <div id="successMessage" class="alert alert-success" role="alert">
+          <p>
+            You message has been sent successfully. We will get back to you
+            shortly.
+          </p>
+          <button  id="thankYou"  class="btn" type="button" >
+            Thank You!
+          </button>
+        </div>
+    
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
