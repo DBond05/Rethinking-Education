@@ -19,6 +19,59 @@ toggleSwitch.addEventListener('change', function () {
   }
 });
 
+//language dropdown change to selected language
+const languageButton = document.getElementById("languageDropdown");
+
+document.querySelectorAll(".dropdown-item").forEach(item => {
+    item.addEventListener("click", function (event) {
+        event.preventDefault();
+      //change button text to selected language
+        languageButton.textContent = this.textContent;
+        //Change page text to selected language using JSON file
+        changeLanguage(this.textContent);
+
+    });
+}
+);
+
+
+//selector to change text content based on JSON file
+const languages = {
+    "English": "en.json",
+    "Español": "es.json"
+};
+function changeLanguage(language) {
+   const file = languages[language];
+
+ 
+    fetch(file)
+    .then(response => response.json())
+    .then(data => {
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+  const key = element.getAttribute("data-i18n");
+  const translation = getTranslation(data, key);
+
+  if (!translation) {
+    return;
+  }
+
+  if (element.tagName === "TEXTAREA" || element.tagName === "INPUT") {
+    element.placeholder = translation;
+  } else {
+    element.textContent = translation;
+  }
+});
+      });
+
+  // to retrieve nested values from the JSON file
+function getTranslation(data, key) {
+  return key
+    .split(".")
+    .reduce((current, part) => current?.[part], data);
+}
+}
+
+
 // Contact popover
 const contactButton = document.querySelector('#contactButton');
 const contactOverlay = document.querySelector('#contactOverlay');
@@ -107,9 +160,5 @@ async function submitMessage(event) {
     } finally {
         
         submitButton.disabled = false;
-      }}
-
-  
-    
-
-    
+    }
+}

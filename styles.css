@@ -28,7 +28,7 @@
     background-color: var(--brand-navy);
   }
 
-  .btn {
+  nav .btn, .contactpage button, #thankYou {
     background: var(--brand-gold);
     border-radius: 15px;
     padding: 10px;
@@ -42,12 +42,14 @@
   }
 
 
-  .btn:hover {
+  nav .btn:hover,.contactpage button:hover,
+   #thankYou:hover {
     background: var(--sun-yellow);
     color: #000;
   }
 
-  .btn:active {
+  nav .btn:active, .contactpage button:active,
+   #thankYou:active {
     background: var(--sun-yellow);
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19);
     transform: translateY(4px);
@@ -85,9 +87,16 @@
   }
 
   .btn-sm {
+    border-radius: 15px;
+    margin: 10px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
     border: none;
-    text-align: left;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19)
   }
+  
 
   .no-li-icon {
     list-style-type: none;
@@ -158,7 +167,7 @@
 
   #insp {
     float: right;
-    max-width: 70%;
+    max-width: 50%;
   }
 
   /* mobile screen adjustments */
@@ -220,6 +229,11 @@
       max-width: 95%;
     }
 
+    #page h4 {
+      font-size: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
   }
 
 /* Contact overlay */
@@ -254,17 +268,19 @@
 }
 
 /* Close button */
-.contact-close {
+
+    .contact-close {
     position: absolute;
     top: 10px;
     right: 15px;
-
+    z-index: 20;
     background: transparent;
     border: none;
     font-size: 1.8rem;
     cursor: pointer;
     color: var(--text-color);
 }
+
 
 /* Dark mode adjustments */
 body.dark-mode .contact-popover {
@@ -303,7 +319,7 @@ body.dark-mode .contact-popover {
 
 #errorMessage {
     position: absolute;
-    top: 0;
+    top: 45px;
     left: 0;
     right: 0;
     z-index: 11;

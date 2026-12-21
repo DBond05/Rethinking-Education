@@ -1,0 +1,114 @@
+{
+    "navbarbtn": {
+    "vision": "Our Vision", 
+    "approach": "A Different Approach",
+    "family": "Family Centric",
+    "org": "Organization",
+    "tech": "Technology",
+    "pilot": "Getting Started",
+    "conclusion": "Conclusion",
+    "contact": "Contact"
+  },
+  "banner": {
+    "h1": "Rethinking Education:",
+    "h4": "A New Model for Learning"
+  },
+  "mission": {
+    "title": "Our Mission",
+    "p1": "Our mission is to improve our society by preparing children to become better citizens. We don't just want to prepare our children to live in the world as it is today but to prepare them to bring about the future promise of our society. We want to prepare them for work but also to fulfill their potential to become successful leaders and parents of the next generation.",
+    "p2": "Our mission is to teach children **how to learn, rather than what to think**. We want students to develop the ability to ask questions, conduct research, evaluate sources, recognize bias, examine evidence, form their own conclusions, and communicate their reasoning effectively. They should feel comfortable questioning information presented to them, including information provided by teachers, parents, institutions, and even our own organization."
+  },
+  "top": {
+    "link": "Back to top."
+  },
+  "vision": {
+    "title": "Our Vision",
+    "p1": "The purpose of education should be to prepare children to become independent, capable, curious individuals who know how to learn, think critically, solve problems, and make informed decisions. Yet much of modern education remains centered on institutional structures, standardized expectations, grade levels, and the delivery of information. Students are often evaluated on their ability to reproduce what they have been taught rather than their ability to independently acquire, evaluate, understand, and apply knowledge.",
+    "p2": "We envision a different approach. We do not intend to replace one prescribed way of thinking with another. Instead, we want to create an environment where intellectual independence is encouraged, curiosity is protected, and conclusions are reached through exploration and evidence rather than instruction alone."
+  },
+  "approach": {
+    "title": "A Different Approach to Education",
+    "p1": "Our educational model moves away from traditional age-based grade levels and standardized pacing. Students progress according to demonstrated understanding and mastery of individual competencies. A child's academic development should not be restricted by the expectations associated with a particular age or grade.",
+    "p2": "One student may be studying advanced mathematics while continuing to develop reading skills. Another may have already mastered several subjects traditionally taught at higher grade levels. Both should be able to progress according to their individual abilities and needs.",
+    "p3": "Progress will be documented through competency-based learning records that identify what students understand, what they are currently learning, and where additional instruction or practice is needed. Assessment will focus on demonstrated knowledge, independent application, retention, and the ability to explain and communicate understanding.",
+    "p4": "Teachers will serve primarily as guides and facilitators of learning. Their responsibility will not simply be to deliver information, but to help students discover how to find, evaluate, organize, understand, and apply it. Teachers should be comfortable acknowledging when they do not know an answer and demonstrating how to find one. Students should learn that being wrong is not a failure, but an opportunity to investigate, reconsider, and improve their understanding.",
+    "h6": "Learning Beyond the Classroom",
+    "p5": "Formal instruction will initially occupy approximately two hours of the daily schedule, but education will not be confined to those instructional periods. The remainder of the day will provide opportunities for independent study, projects, practical activities, collaboration, research, creative exploration, and the development of interpersonal skills.",
+    "p6": "A child's interest in one subject may become the starting point for learning across many disciplines. An interest in marine biology, for example, can lead to the study of biology, chemistry, mathematics, weather, geography, environmental science, and technology. Rather than limiting children to predetermined subject boundaries, we want to encourage them to follow questions and discover the connections between different areas of knowledge.",
+    "p7": "Students will also have opportunities to teach one another. Explaining a concept to someone else requires a level of understanding that goes beyond memorizing an answer. Peer instruction, collaborative projects, and shared responsibilities will help develop communication, cooperation, and problem-solving skills.",
+    "p8": "Our objective is to create an environment where learning becomes a natural part of everyday life rather than an activity children associate exclusively with school.",
+    "insp": "**life is learning. There are no breaks from life.**"
+  },
+  "family": {
+    "title": "Education Built Around the Family",
+    "p1": "We envision an educational service that adapts to the needs of families rather than requiring families to organize their lives around institutional schedules.",
+    "p2": "Parents will remain actively involved in directing their children's educational priorities. Through the organization's software platform, parents will be able to select subjects and learning objectives, review progress, communicate with educators, and participate in educational planning. Parents will be able to monitor their children while they are at the learning center. We will facilitate private communications between children and their parents. Encrypted visual monitoring devices will be installed in common areas, allowing parents to log in and observe their children while they are at the learning center.",
+    "p3": "The organization will operate similarly to a subscription-based educational platform, providing families with access to educational infrastructure, instructional support, learning resources, technology, and physical learning environments.",
+    "p4": "The service will provide flexible scheduling and year-round availability, recognizing that families have different employment schedules, responsibilities, and circumstances. Extended operating hours and flexible participation options will help accommodate families who work nontraditional schedules, including healthcare professionals and other shift workers.",
+    "p5": "A child's participation in the educational program should not be treated as a matter of blame or punishment for the child or their family. If a child becomes resistant to attending or participating, our first response will be to examine whether the program, learning environment, schedule, or instructional approach needs adjustment. Engaging the child and creating an environment that encourages participation will be an organizational responsibility."
+  },
+  "org": {
+    "title": "Organized for Success",
+    "subtitle": "Small Learning Communities",
+    "p1": "Rather than beginning with large institutional campuses, we envision a network of small, home-like learning centers. We believe traditional institutional structures can unintentionally reinforce the idea that learning occurs only in a particular place and at a particular time. We want to create an environment  where children experience learning as a lifelong process that occurs everywhere and at all times. Children should be encouraged to view learning as a natural part of everyday life rather than an activity. We believe this is the advantage that home schooling has over institutionalized learning. We want to create an environment that combines the advantages of both methods of learning",
+    "p2": "These environments will bring together children of different ages and abilities, allowing them to learn collaboratively while progressing individually. Each campus will provide spaces for formal instruction, independent study, creative activities, practical projects, and community interaction.",
+    "p3": "The organization will use a shared leadership model in which educational and administrative responsibilities are distinct but equally important. Educational leadership will oversee instruction, student development, and mastery assessment. Administrative leadership will manage operations, scheduling, records, facilities, and financial administration. We believe this shared responsibility model, which reflects the complementary roles and cooperation found in a successful two-parent household, will help children learn to work collaboratively and develop stronger personal and professional relationships.",
+    "p4": "Both roles will work collaboratively, demonstrating the mutual respect, shared responsibility, and constructive problem-solving we expect students to develop.",
+    "p5": "A central organizational authority will ensure compliance with applicable federal, state, and local requirements, oversee organizational accountability, resolve serious disputes, establish security protocols, and ensure that individual campuses remain consistent with the organization's mission while retaining reasonable operational autonomy.",
+    "p6": "We believe children learn as much from observing the behavior of the adults around them as they do from formal instruction. Our campuses should therefore model the principles we teach: fairness, responsibility, transparency, respect, and cooperation.",
+    "insp": "**Justice without cruelty. Accountability without humiliation. Mercy without favoritism.**",
+    "subtitle2": "A Network of Learning Opportunities",
+    "p7": "As the organization develops, we envision establishing additional campuses with different educational emphases and specialized resources. The small campus size allows for maximum flexibility so that each family can select the campus that best meets their needs.",
+    "p8": "Some locations may emphasize science and technology, music and the arts, business and entrepreneurship, or practical trades and skills. Other locations may be designed around the scheduling needs of particular working communities (such as nursing or medical communities). While others can be designed to serve parents who speak different languages, have different cultural backgrounds or want a religious-focused education. Our goal is to create an environment that is inclusive and welcoming to all families.",
+    "p9": "Students will still receive a broad educational foundation regardless of their campus. Specialized instructors and subject-matter experts may travel between locations, allowing students to benefit from resources that would be difficult or unnecessarily expensive for every individual campus to maintain.",
+    "p10": "Campuses may also collaborate on projects, combining their different areas of expertise to create opportunities that would not be available within a single small learning community. Such a collaborative project might include a theatrical performance. The performance could include:",
+    "org.p10List": {
+    "1": "Students from an arts-focused campus perform.",
+    "2": "Students from a music-focused campus provide accompaniment.",
+    "3": "Students from a science-focused campus create the lighting, sound effects, and video recording.",
+    "4": "Students from a business-focused campus manage ticket sales and marketing.",
+    "5": "Students from a practical-trades-focused campus build the stage and set."
+} },
+  "tech": {
+    "title": "Technology and Individualized Learning",
+    "p1": "Technology will provide the infrastructure necessary to support individualized education and eventually expand the service beyond physical campuses. Our software platform will be custom-designed to support the education model and needs of the organization. It will not be a generic learning management system or a prepackaged software curriculum.",
+    "p2": "We intend to develop a software platform that maintains student learning profiles, tracks competency development and maps progress to state standards, supports individualized learning plans, provides progress reports, and facilitates communication between parents, students and educators.",
+    "p3": "Instead of using a generic curriculum, we will leverage artificial intelligence to create personalized learning experiences. Artificial intelligence may assist with generating educational materials, adapting lessons to individual reading levels and interests, providing additional practice, and identifying areas where students may need support. These tools will supplement the work of educators rather than replace human instruction, supervision, and judgment.",
+    "p4": "The platform will also allow the organization to maintain consistent educational records across campuses and provide continuity when students move between locations or instructional environments.",
+    "p5": "Ultimately, the technology will make it possible to provide educational services to families who may not have access to a physical campus, creating opportunities for the organization to grow beyond its initial locations."
+  },
+  "pilot": {
+    "title": "Establishing the First Campus",
+    "p1": "We intend to establish the pilot campus in a location that is accessible to families, has a sufficient population of children in the target age range, and provides the necessary facilities and resources to support the educational model. Dallas, Texas is a potential location for the first campus because of its size, demographics and Texas's laws concerning the operation of learning centers offer a favorable regulatory environment for the organization.",
+    "p2": "The organization will begin with a small pilot program serving children ages 6 through 12. This defined age range is intended to establish a manageable starting point while allowing the organization to demonstrate the educational model, evaluate its effectiveness, and develop sustainable operating practices.",
+    "p3": "Younger children are an important part of our long-term vision. However, early-childhood programs require additional staffing, supervision, facilities, and specialized resources. We intend to introduce younger age groups as the organization develops the financial and operational capacity to serve them appropriately.",
+    "p4": "The initial pilot will focus on demonstrating measurable educational progress, refining instructional methods, testing the technology platform, establishing realistic operating costs, and developing the organizational structure necessary for future expansion.",
+    "p5": "We are considering a nonprofit organizational structure supported through family tuition, charitable contributions, grants, employer partnerships, and scholarship funding. Our intention is to create an educational opportunity that is accessible to families across different economic circumstances, rather than limiting participation exclusively to those who can afford the full cost of tuition.",
+    "p6": "The first campus will serve as the foundation for evaluating the model and establishing the evidence necessary to support additional locations."
+  },
+  "conclusion": {
+    "title": "Conclusion",
+    "p1": "Our objective is not simply to prepare students to graduate from a school. We want to prepare them to participate meaningfully in the world around them.",
+    "p2": "Students will develop academic competencies alongside practical knowledge, communication skills, research abilities, financial literacy, problem-solving, and the capacity to work collaboratively with others.",
+    "p3": "Our model establishes age 16 as the earliest graduation point, regardless of how advanced a student's academic progress may be. Students will have time to develop beyond academic achievement, explore interests, gain practical experience, and consider future educational and career opportunities.",
+    "p4": "Upon completion of the program, each student will have an educational portfolio documenting academic competencies, projects, research, demonstrated skills, and personal areas of development. This record will help students pursue higher education, technical training, apprenticeships, employment, or other opportunities appropriate to their individual circumstances.",
+    "p5": "We are not educating children merely to succeed in the world as it exists. We are preparing them to understand it, contribute to it, and participate in creating the world that comes next.",
+    "p6": "We believe education should do more than transfer information from one generation to the next. It should develop the ability to acquire knowledge, question assumptions, recognize problems, evaluate possibilities, and create solutions.",
+    "p7": "Children should not leave an educational environment believing that learning ends when school ends, that knowledge belongs exclusively to authorities, or that their responsibility is simply to remember what someone else has told them.",
+    "p8": "They should leave knowing how to find answers, how to recognize when an answer is unreliable, how to change their minds when presented with better evidence, and how to continue learning long after formal education is complete.",
+    "p9": "Our vision is to create an educational community that places curiosity, intellectual independence, individual development, and lifelong learning at the center of everything it does. We are not simply proposing another school or another homeschooling option. We are proposing a different way to organize educational services around children and families, supported by technology, professional instruction, and a community that recognizes learning as a lifelong process.",
+    "insp": "**The ultimate measure of our success will not be how well children learn to follow instructions, but how well they learn to think, discover, question, create, and direct their own learning.**"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "p1": "Have questions or want to learn more? We'd love to hear from you.",
+    "name": "Name:",
+    "email": "Email:",
+    "message": "Write your message here...",
+    "submit": "Send Message",
+    "cancel": "Cancel",
+    "error": "Something went wrong. Please try again.",
+    "success": "Your message has been sent successfully. We will get back to you shortly.",
+    "thankYou": "Thank You!"
+  }
+}

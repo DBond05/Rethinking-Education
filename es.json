@@ -1,0 +1,115 @@
+{
+  "navbarbtn": {
+    "vision": "Nuestra visión",
+    "approach": "Un enfoque diferente",
+    "family": "Centrado en la familia",
+    "org": "Organización",
+    "tech": "Tecnología",
+    "pilot": "Comenzando",
+    "conclusion": "Conclusión",
+    "contact": "Contacto"
+  },
+  "banner": {
+    "h1": "Repensar la educación:",
+    "h4": "Un nuevo modelo de aprendizaje"
+  },
+  "mission": {
+    "title": "Nuestra misión",
+    "p1": "Nuestra misión es mejorar nuestra sociedad preparando a los niños para que se conviertan en mejores ciudadanos. No queremos simplemente preparar a nuestros hijos para vivir en el mundo tal como es hoy, sino prepararlos para contribuir al futuro que nuestra sociedad puede alcanzar. Queremos prepararlos para el trabajo, pero también para que desarrollen todo su potencial y se conviertan en líderes exitosos y padres de la próxima generación.",
+    "p2": "Nuestra misión es enseñar a los niños **cómo aprender, en lugar de qué pensar**. Queremos que los estudiantes desarrollen la capacidad de hacer preguntas, investigar, evaluar fuentes, reconocer prejuicios, examinar pruebas, formular sus propias conclusiones y comunicar sus razonamientos de manera eficaz. Deben sentirse cómodos cuestionando la información que se les presenta, incluida la información proporcionada por maestros, padres, instituciones e incluso nuestra propia organización."
+  },
+  "top": {
+    "link": "Volver al inicio."
+  },
+  "vision": {
+    "title": "Nuestra visión",
+    "p1": "El propósito de la educación debe ser preparar a los niños para que se conviertan en personas independientes, capaces y curiosas, que sepan aprender, pensar críticamente, resolver problemas y tomar decisiones fundamentadas. Sin embargo, gran parte de la educación moderna sigue centrada en estructuras institucionales, expectativas estandarizadas, niveles escolares y la transmisión de información. A menudo, se evalúa a los estudiantes por su capacidad para reproducir lo que se les ha enseñado, en lugar de evaluar su capacidad para adquirir, analizar, comprender y aplicar conocimientos de manera independiente.",
+    "p2": "Imaginamos un enfoque diferente. No pretendemos sustituir una forma de pensar impuesta por otra. En cambio, queremos crear un entorno donde se fomente la independencia intelectual, se proteja la curiosidad y las conclusiones se alcancen mediante la exploración y las pruebas, y no únicamente mediante la instrucción."
+  },
+  "approach": {
+    "title": "Un enfoque diferente de la educación",
+    "p1": "Nuestro modelo educativo se aleja de los niveles escolares tradicionales basados en la edad y del ritmo estandarizado de enseñanza. Los estudiantes avanzan según la comprensión demostrada y el dominio de competencias individuales. El desarrollo académico de un niño no debe estar limitado por las expectativas asociadas con una edad o un grado escolar determinados.",
+    "p2": "Un estudiante puede estar estudiando matemáticas avanzadas mientras continúa desarrollando sus habilidades de lectura. Otro puede haber dominado ya varias materias que tradicionalmente se enseñan en grados superiores. Ambos deben poder avanzar de acuerdo con sus capacidades y necesidades individuales.",
+    "p3": "El progreso se documentará mediante registros de aprendizaje basados en competencias que identifiquen lo que los estudiantes comprenden, lo que están aprendiendo actualmente y dónde necesitan instrucción o práctica adicional. La evaluación se centrará en los conocimientos demostrados, la aplicación independiente, la retención y la capacidad de explicar y comunicar lo aprendido.",
+    "p4": "Los maestros actuarán principalmente como guías y facilitadores del aprendizaje. Su responsabilidad no será simplemente transmitir información, sino ayudar a los estudiantes a descubrir cómo encontrarla, evaluarla, organizarla, comprenderla y aplicarla. Los maestros deben sentirse cómodos reconociendo cuando no saben una respuesta y demostrando cómo encontrarla. Los estudiantes deben aprender que equivocarse no es un fracaso, sino una oportunidad para investigar, reconsiderar y mejorar su comprensión.",
+    "h6": "Aprender más allá del aula",
+    "p5": "Al principio, la instrucción formal ocupará aproximadamente dos horas del horario diario, pero la educación no estará limitada a esos períodos de instrucción. El resto del día ofrecerá oportunidades para el estudio independiente, proyectos, actividades prácticas, colaboración, investigación, exploración creativa y desarrollo de habilidades interpersonales.",
+    "p6": "El interés de un niño por una materia puede convertirse en el punto de partida para aprender sobre muchas disciplinas. Por ejemplo, el interés por la biología marina puede llevar al estudio de la biología, la química, las matemáticas, el clima, la geografía, las ciencias ambientales y la tecnología. En lugar de limitar a los niños a fronteras predeterminadas entre materias, queremos animarlos a seguir sus preguntas y descubrir las conexiones entre distintas áreas del conocimiento.",
+    "p7": "Los estudiantes también tendrán oportunidades de enseñarse unos a otros. Explicar un concepto a otra persona requiere un nivel de comprensión que va más allá de memorizar una respuesta. La enseñanza entre compañeros, los proyectos colaborativos y las responsabilidades compartidas ayudarán a desarrollar habilidades de comunicación, cooperación y resolución de problemas.",
+    "p8": "Nuestro objetivo es crear un entorno donde el aprendizaje se convierta en una parte natural de la vida cotidiana, en lugar de una actividad que los niños asocien exclusivamente con la escuela.",
+    "insp": "**la vida es aprendizaje. No hay pausas en la vida.**"
+  },
+  "family": {
+    "title": "Una educación centrada en la familia",
+    "p1": "Imaginamos un servicio educativo que se adapte a las necesidades de las familias, en lugar de exigir que las familias organicen sus vidas en función de los horarios institucionales.",
+    "p2": "Los padres seguirán participando activamente en la orientación de las prioridades educativas de sus hijos. A través de la plataforma de software de la organización, podrán seleccionar materias y objetivos de aprendizaje, revisar el progreso, comunicarse con los educadores y participar en la planificación educativa. Los padres podrán supervisar a sus hijos mientras estén en el centro de aprendizaje. Facilitaremos la comunicación privada entre los niños y sus padres. Se instalarán dispositivos de monitoreo visual cifrados en las áreas comunes, lo que permitirá a los padres iniciar sesión y observar a sus hijos mientras estén en el centro de aprendizaje.",
+    "p3": "La organización funcionará de manera similar a una plataforma educativa por suscripción, proporcionando a las familias acceso a infraestructura educativa, apoyo didáctico, recursos de aprendizaje, tecnología y espacios físicos de aprendizaje.",
+    "p4": "El servicio ofrecerá horarios flexibles y disponibilidad durante todo el año, reconociendo que las familias tienen distintos horarios laborales, responsabilidades y circunstancias. Los horarios de atención ampliados y las opciones de participación flexibles ayudarán a atender a las familias con horarios de trabajo no tradicionales, incluidos los profesionales de la salud y otros trabajadores por turnos.",
+    "p5": "La participación de un niño en el programa educativo no debe tratarse como motivo de culpa o castigo para el niño ni para su familia. Si un niño se resiste a asistir o participar, nuestra primera respuesta será examinar si es necesario ajustar el programa, el entorno de aprendizaje, el horario o el enfoque educativo. Será responsabilidad de la organización involucrar al niño y crear un entorno que fomente su participación."
+  },
+  "org": {
+    "title": "Organizados para alcanzar el éxito",
+    "subtitle": "Pequeñas comunidades de aprendizaje",
+    "p1": "En lugar de comenzar con grandes campus institucionales, imaginamos una red de pequeños centros de aprendizaje con un ambiente hogareño. Creemos que las estructuras institucionales tradicionales pueden reforzar involuntariamente la idea de que el aprendizaje ocurre únicamente en un lugar y en un horario determinados. Queremos crear un entorno donde los niños experimenten el aprendizaje como un proceso que dura toda la vida y que ocurre en todas partes y en todo momento. Se debe animar a los niños a ver el aprendizaje como una parte natural de la vida cotidiana y no como una actividad aislada. Creemos que esta es la ventaja que la educación en el hogar tiene sobre el aprendizaje institucionalizado. Queremos crear un entorno que combine las ventajas de ambos métodos de aprendizaje.",
+    "p2": "Estos entornos reunirán a niños de diferentes edades y capacidades, permitiéndoles aprender de manera colaborativa mientras avanzan individualmente. Cada sede contará con espacios para la instrucción formal, el estudio independiente, las actividades creativas, los proyectos prácticos y la interacción comunitaria.",
+    "p3": "La organización utilizará un modelo de liderazgo compartido en el que las responsabilidades educativas y administrativas serán distintas, pero igualmente importantes. El liderazgo educativo supervisará la instrucción, el desarrollo de los estudiantes y la evaluación del dominio de competencias. El liderazgo administrativo gestionará las operaciones, los horarios, los registros, las instalaciones y la administración financiera. Creemos que este modelo de responsabilidad compartida, que refleja las funciones complementarias y la cooperación presentes en un hogar exitoso con dos padres, ayudará a los niños a aprender a trabajar en colaboración y a desarrollar relaciones personales y profesionales más sólidas.",
+    "p4": "Ambas funciones trabajarán en colaboración y demostrarán el respeto mutuo, la responsabilidad compartida y la resolución constructiva de problemas que esperamos que desarrollen los estudiantes.",
+    "p5": "Una autoridad organizativa central garantizará el cumplimiento de los requisitos federales, estatales y locales aplicables, supervisará la rendición de cuentas de la organización, resolverá disputas graves, establecerá protocolos de seguridad y garantizará que cada sede se mantenga fiel a la misión de la organización, conservando al mismo tiempo una autonomía operativa razonable.",
+    "p6": "Creemos que los niños aprenden tanto al observar el comportamiento de los adultos que los rodean como mediante la instrucción formal. Por lo tanto, nuestras sedes deben ser un ejemplo de los principios que enseñamos: justicia, responsabilidad, transparencia, respeto y cooperación.",
+    "insp": "**Justicia sin crueldad. Responsabilidad sin humillación. Misericordia sin favoritismos.**",
+    "subtitle2": "Una red de oportunidades de aprendizaje",
+    "p7": "A medida que la organización se desarrolle, imaginamos establecer sedes adicionales con distintos enfoques educativos y recursos especializados. El tamaño reducido de cada sede permite la máxima flexibilidad para que cada familia pueda elegir la que mejor responda a sus necesidades.",
+    "p8": "Algunas sedes podrán dar prioridad a la ciencia y la tecnología, la música y las artes, los negocios y el emprendimiento, o los oficios y las habilidades prácticas. Otras podrán diseñarse en torno a las necesidades de horario de determinadas comunidades laborales (como las comunidades de enfermería o del sector médico). También podrá haber sedes diseñadas para atender a padres que hablen distintos idiomas, tengan diferentes orígenes culturales o deseen una educación centrada en la religión. Nuestro objetivo es crear un entorno inclusivo y acogedor para todas las familias.",
+    "p9": "Todos los estudiantes recibirán una formación educativa amplia, independientemente de la sede a la que asistan. Instructores especializados y expertos en distintas materias podrán desplazarse entre las sedes, lo que permitirá a los estudiantes beneficiarse de recursos que serían difíciles o innecesariamente costosos de mantener en cada sede individual.",
+    "p10": "Las sedes también podrán colaborar en proyectos, combinando sus distintas áreas de especialización para crear oportunidades que no estarían disponibles dentro de una sola comunidad de aprendizaje pequeña. Un proyecto colaborativo de este tipo podría incluir una representación teatral. La representación podría incluir:",
+    "org.p10List": {
+      "1": "Los estudiantes de una sede especializada en artes se encargarán de la actuación.",
+      "2": "Los estudiantes de una sede especializada en música proporcionarán el acompañamiento.",
+      "3": "Los estudiantes de una sede especializada en ciencias crearán la iluminación, los efectos de sonido y la grabación en video.",
+      "4": "Los estudiantes de una sede especializada en negocios se encargarán de la venta de entradas y el mercadeo.",
+      "5": "Los estudiantes de una sede especializada en oficios prácticos construirán el escenario y la escenografía."
+    }
+  },
+  "tech": {
+    "title": "Tecnología y aprendizaje personalizado",
+    "p1": "La tecnología proporcionará la infraestructura necesaria para apoyar la educación personalizada y, con el tiempo, ampliar el servicio más allá de las sedes físicas. Nuestra plataforma de software estará diseñada a medida para apoyar el modelo educativo y las necesidades de la organización. No será un sistema genérico de gestión del aprendizaje ni un plan de estudios preempaquetado.",
+    "p2": "Tenemos la intención de desarrollar una plataforma de software que mantenga perfiles de aprendizaje de los estudiantes, haga seguimiento del desarrollo de competencias y relacione el progreso con los estándares estatales, facilite planes de aprendizaje individualizados, proporcione informes de progreso y permita la comunicación entre padres, estudiantes y educadores.",
+    "p3": "En lugar de utilizar un plan de estudios genérico, aprovecharemos la inteligencia artificial para crear experiencias de aprendizaje personalizadas. La inteligencia artificial podrá ayudar a generar materiales educativos, adaptar las lecciones a los niveles de lectura y los intereses individuales, proporcionar práctica adicional e identificar áreas en las que los estudiantes puedan necesitar apoyo. Estas herramientas complementarán el trabajo de los educadores, en lugar de sustituir la instrucción, la supervisión y el criterio humanos.",
+    "p4": "La plataforma también permitirá a la organización mantener registros educativos coherentes entre las distintas sedes y ofrecer continuidad cuando los estudiantes se trasladen de una sede o entorno educativo a otro.",
+    "p5": "En última instancia, la tecnología hará posible ofrecer servicios educativos a familias que quizá no tengan acceso a una sede física, creando oportunidades para que la organización crezca más allá de sus ubicaciones iniciales."
+  },
+  "pilot": {
+    "title": "Establecimiento de la primera sede",
+    "p1": "Tenemos la intención de establecer la sede piloto en un lugar accesible para las familias, con una población suficiente de niños dentro del rango de edad objetivo y con las instalaciones y los recursos necesarios para apoyar el modelo educativo. Dallas, Texas, es una posible ubicación para la primera sede debido a su tamaño, su demografía y las leyes de Texas relacionadas con el funcionamiento de centros de aprendizaje, que ofrecen un entorno regulatorio favorable para la organización.",
+    "p2": "La organización comenzará con un programa piloto pequeño que atenderá a niños de 6 a 12 años. Este rango de edad definido busca establecer un punto de partida manejable y, al mismo tiempo, permitir que la organización demuestre el modelo educativo, evalúe su eficacia y desarrolle prácticas operativas sostenibles.",
+    "p3": "Los niños más pequeños son una parte importante de nuestra visión a largo plazo. Sin embargo, los programas para la primera infancia requieren personal, supervisión, instalaciones y recursos especializados adicionales. Tenemos la intención de incorporar grupos de menor edad a medida que la organización desarrolle la capacidad financiera y operativa para atenderlos adecuadamente.",
+    "p4": "El programa piloto inicial se centrará en demostrar avances educativos medibles, perfeccionar los métodos de enseñanza, probar la plataforma tecnológica, establecer costos operativos realistas y desarrollar la estructura organizativa necesaria para futuras expansiones.",
+    "p5": "Estamos considerando una estructura organizativa sin fines de lucro, respaldada por las cuotas de las familias, contribuciones benéficas, subvenciones, alianzas con empleadores y fondos para becas. Nuestra intención es crear una oportunidad educativa accesible para familias de distintas circunstancias económicas, en lugar de limitar la participación exclusivamente a quienes puedan pagar el costo total de la matrícula.",
+    "p6": "La primera sede servirá como base para evaluar el modelo y establecer las pruebas necesarias que respalden la apertura de sedes adicionales."
+  },
+  "conclusion": {
+    "title": "Conclusión",
+    "p1": "Nuestro objetivo no es simplemente preparar a los estudiantes para graduarse de una escuela. Queremos prepararlos para participar de manera significativa en el mundo que los rodea.",
+    "p2": "Los estudiantes desarrollarán competencias académicas junto con conocimientos prácticos, habilidades de comunicación, capacidades de investigación, educación financiera, resolución de problemas y la capacidad de trabajar en colaboración con otras personas.",
+    "p3": "Nuestro modelo establece los 16 años como la edad mínima para graduarse, independientemente de cuánto haya avanzado académicamente un estudiante. Los estudiantes tendrán tiempo para desarrollarse más allá de los logros académicos, explorar sus intereses, adquirir experiencia práctica y considerar futuras oportunidades educativas y profesionales.",
+    "p4": "Al completar el programa, cada estudiante contará con un portafolio educativo que documentará sus competencias académicas, proyectos, investigaciones, habilidades demostradas y áreas de desarrollo personal. Este registro ayudará a los estudiantes a continuar con estudios superiores, formación técnica, programas de aprendizaje profesional, empleo u otras oportunidades adecuadas a sus circunstancias individuales.",
+    "p5": "No estamos educando a los niños simplemente para que tengan éxito en el mundo tal como existe. Los estamos preparando para comprenderlo, contribuir a él y participar en la creación del mundo que vendrá.",
+    "p6": "Creemos que la educación debe hacer más que transmitir información de una generación a otra. Debe desarrollar la capacidad de adquirir conocimientos, cuestionar suposiciones, reconocer problemas, evaluar posibilidades y crear soluciones.",
+    "p7": "Los niños no deben salir de un entorno educativo creyendo que el aprendizaje termina cuando termina la escuela, que el conocimiento pertenece exclusivamente a las autoridades o que su responsabilidad consiste simplemente en recordar lo que otra persona les ha dicho.",
+    "p8": "Deben salir sabiendo cómo encontrar respuestas, cómo reconocer cuándo una respuesta no es confiable, cómo cambiar de opinión cuando se les presentan mejores pruebas y cómo seguir aprendiendo mucho después de haber completado su educación formal.",
+    "p9": "Nuestra visión es crear una comunidad educativa que coloque la curiosidad, la independencia intelectual, el desarrollo individual y el aprendizaje permanente en el centro de todo lo que hace. No estamos proponiendo simplemente otra escuela u otra opción de educación en el hogar. Estamos proponiendo una manera diferente de organizar los servicios educativos en torno a los niños y las familias, con el apoyo de la tecnología, la instrucción profesional y una comunidad que reconoce el aprendizaje como un proceso que dura toda la vida.",
+    "insp": "**La medida definitiva de nuestro éxito no será qué tan bien aprenden los niños a seguir instrucciones, sino qué tan bien aprenden a pensar, descubrir, cuestionar, crear y dirigir su propio aprendizaje.**"
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "p1": "¿Tienes preguntas o quieres saber más? Nos encantaría saber de ti.",
+    "name": "Nombre:",
+    "email": "Correo electrónico:",
+    "message": "Escribe tu mensaje aquí...",
+    "submit": "Enviar Mensaje",
+    "cancel": "Cancelar",
+    "error": "Algo salió mal. Inténtalo de nuevo.",
+    "success": "Tu mensaje se ha enviado correctamente. Nos pondremos en contacto contigo en breve.",
+    "thankYou": "¡Gracias!"
+  }
+}
