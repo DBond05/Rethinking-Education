@@ -62,7 +62,7 @@
     "p8": "Algunas sedes podrán dar prioridad a la ciencia y la tecnología, la música y las artes, los negocios y el emprendimiento, o los oficios y las habilidades prácticas. Otras podrán diseñarse en torno a las necesidades de horario de determinadas comunidades laborales (como las comunidades de enfermería o del sector médico). También podrá haber sedes diseñadas para atender a padres que hablen distintos idiomas, tengan diferentes orígenes culturales o deseen una educación centrada en la religión. Nuestro objetivo es crear un entorno inclusivo y acogedor para todas las familias.",
     "p9": "Todos los estudiantes recibirán una formación educativa amplia, independientemente de la sede a la que asistan. Instructores especializados y expertos en distintas materias podrán desplazarse entre las sedes, lo que permitirá a los estudiantes beneficiarse de recursos que serían difíciles o innecesariamente costosos de mantener en cada sede individual.",
     "p10": "Las sedes también podrán colaborar en proyectos, combinando sus distintas áreas de especialización para crear oportunidades que no estarían disponibles dentro de una sola comunidad de aprendizaje pequeña. Un proyecto colaborativo de este tipo podría incluir una representación teatral. La representación podría incluir:",
-    "org.p10List": {
+    "p10List": {
       "1": "Los estudiantes de una sede especializada en artes se encargarán de la actuación.",
       "2": "Los estudiantes de una sede especializada en música proporcionarán el acompañamiento.",
       "3": "Los estudiantes de una sede especializada en ciencias crearán la iluminación, los efectos de sonido y la grabación en video.",
